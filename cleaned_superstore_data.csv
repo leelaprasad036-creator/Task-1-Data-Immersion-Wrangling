@@ -1,0 +1,51 @@
+Order ID,Date,Customer,Segment,Region,Category,Sub-Category,Product,Sales,Profit,Qty
+CA-2016-152156,2016-11-08,Claire Gute,Consumer,South,Furniture,Bookcases,Bush Somerset Collection Bookcase,261.96,41.91,2
+CA-2016-152156,2016-11-08,Claire Gute,Consumer,South,Furniture,Chairs,Hon Deluxe Fabric Upholstered Stacking Chairs,731.94,219.58,3
+CA-2016-138688,2016-06-12,Darrin Van Huff,Corporate,West,Office Supplies,Labels,Self-Adhesive Address Labels for Typewriters by Universal,14.62,6.87,2
+US-2015-108966,2015-10-11,Sean O'Donnell,Consumer,South,Furniture,Tables,Bretford CR4500 Series Slim Rectangular Table,957.58,-383.03,5
+US-2015-108966,2015-10-11,Sean O'Donnell,Consumer,South,Office Supplies,Storage,Eldon Fold 'N Roll Cart System,22.37,2.52,2
+CA-2014-115812,2014-06-09,Brosina Hoffman,Consumer,West,Furniture,Furnishings,Eldon Expressions Wood and Plastic Accessories,48.86,14.17,7
+CA-2014-115812,2014-06-09,Brosina Hoffman,Consumer,West,Office Supplies,Art,Newell 322,7.28,1.97,4
+CA-2014-115812,2014-06-09,Brosina Hoffman,Consumer,West,Technology,Phones,Mitel 5320 IP Phone VoIP phone,907.15,90.72,6
+CA-2014-115812,2014-06-09,Brosina Hoffman,Consumer,West,Office Supplies,Binders,DXL Angle-View Binders with Locking Rings by Samsill,18.5,5.78,3
+CA-2014-115812,2014-06-09,Brosina Hoffman,Consumer,West,Office Supplies,Appliances,Belkin F5C206VTEL 6 Outlet Surge,114.9,34.47,5
+CA-2014-115812,2014-06-09,Brosina Hoffman,Consumer,West,Furniture,Tables,Chromcraft Rectangular Conference Tables,1706.18,85.31,9
+CA-2014-115812,2014-06-09,Brosina Hoffman,Consumer,West,Technology,Phones,Konftel 250 Conference phone - Charcoal black,911.42,68.36,4
+CA-2017-114412,2017-04-15,Andrew Allen,Consumer,South,Office Supplies,Paper,Xerox 1967,15.55,5.44,3
+CA-2016-161389,2016-12-05,Irene Maddox,Consumer,West,Office Supplies,Binders,Fellowes PB200 Plastic Comb Binding Machine,407.98,132.59,3
+US-2015-118983,2015-11-22,Harold Pawlan,Home Office,Central,Office Supplies,Appliances,Holmes HEPA Air Purifier,68.81,-123.86,5
+US-2015-118983,2015-11-22,Harold Pawlan,Home Office,Central,Office Supplies,Binders,Storex DuraTech Recycled Plastic Frosted Binders,2.54,-3.82,3
+CA-2014-105893,2014-11-11,Pete Kriz,Consumer,Central,Office Supplies,Storage,Stur-D-Stor Shelving Frames,665.88,-262.93,6
+CA-2014-167164,2014-05-13,Zuschuss Donatelli,Consumer,West,Office Supplies,Art,Fiskars 8 Student Scissors,55.5,10.35,2
+CA-2014-143336,2014-08-27,Ken Black,Corporate,Central,Office Supplies,Envelopes,Poly String Tie Envelopes,19.98,6.99,5
+CA-2014-143336,2014-08-27,Ken Black,Corporate,Central,Office Supplies,Binders,GBC Ibimaster 500 Manual ProClick Binding System,3.54,0.53,2
+CA-2016-137330,2016-12-09,Joseph Ottinger,Corporate,West,Technology,Copiers,Hewlett Packard LaserJet 3310 Copier,2099.98,420.0,7
+CA-2016-137330,2016-12-09,Joseph Ottinger,Corporate,West,Office Supplies,Paper,Xerox 4200 Series MultiUse Premium Copy Paper,247.68,29.72,96
+CA-2016-137330,2016-12-09,Joseph Ottinger,Corporate,West,Technology,Phones,Cisco SPA 501G IP Phone,213.48,16.01,3
+CA-2016-133648,2016-10-17,Chris Emery,Consumer,Central,Technology,Phones,Konftel 250 Conference phone - Charcoal black,1097.54,109.75,7
+CA-2015-119823,2015-12-24,Henry MacAllister,Consumer,West,Office Supplies,Binders,Avery Extra-Wide Heavy Gauge Vinyl Binders,19.54,4.88,2
+CA-2015-139892,2015-09-17,Mick Scatterfield,Consumer,East,Furniture,Chairs,Global Leather and Oak Executive Chair,2573.82,-1557.96,9
+CA-2015-100678,2015-03-07,Seth Becker,Consumer,East,Technology,Copiers,Samsung CLP-510 Color Laser Printer,1199.97,239.99,3
+CA-2015-100678,2015-03-07,Seth Becker,Consumer,East,Office Supplies,Paper,Xerox 1916,16.38,4.55,7
+CA-2014-130631,2014-05-11,Carl Black,Corporate,East,Furniture,Bookcases,Bush Mission Pointe Library With Doors,503.6,-1.68,7
+CA-2014-130631,2014-05-11,Carl Black,Corporate,East,Furniture,Chairs,Iceberg Nesting Folding Chair,102.9,20.58,3
+CA-2017-131492,2017-12-14,Tom Christianson,Consumer,East,Office Supplies,Binders,GBC ProClick Binding System,539.7,97.15,3
+CA-2017-131492,2017-12-14,Tom Christianson,Consumer,East,Technology,Accessories,Memorex 32MB USB flash drive - USB,29.49,4.42,2
+CA-2014-157389,2014-10-02,Jonathan Mills,Corporate,East,Office Supplies,Binders,Ibico Hi-Tech Manual Binding System,2.98,0.72,4
+CA-2014-157389,2014-10-02,Jonathan Mills,Corporate,East,Technology,Accessories,Logitech Wireless Combo MK270,73.44,5.51,4
+CA-2016-102925,2016-06-28,Eric Hoffmann,Consumer,East,Technology,Accessories,Logitech Wireless Mouse M325,16.6,5.98,4
+CA-2016-102925,2016-06-28,Eric Hoffmann,Consumer,East,Technology,Phones,Cisco IP Phone 7962,1143.36,85.75,4
+CA-2016-137985,2016-11-12,Alejandro Grove,Consumer,South,Technology,Phones,Motorola Smart Phone,383.94,28.8,7
+CA-2016-137985,2016-11-12,Alejandro Grove,Consumer,South,Office Supplies,Binders,Avery 511,4.7,0.41,2
+CA-2016-137985,2016-11-12,Alejandro Grove,Consumer,South,Technology,Accessories,Plantronics CS510 - Wireless Headset,199.98,59.99,2
+CA-2017-146205,2017-05-04,Irene Kaufmann,Consumer,Central,Office Supplies,Storage,SAFCO Boltless Steel Shelving,246.0,0.0,6
+CA-2017-146205,2017-05-04,Irene Kaufmann,Consumer,Central,Furniture,Bookcases,DMI Eclipse Executive Suite Bookcases,1047.83,188.61,5
+CA-2017-159834,2017-10-11,Erin Mull,Home Office,East,Office Supplies,Paper,Memo Book,16.45,4.93,4
+CA-2017-159834,2017-10-11,Erin Mull,Home Office,East,Furniture,Chairs,Hon Deluxe Fabric Upholstered Stacking Chairs,648.0,227.81,4
+CA-2016-118977,2016-10-13,Mike Caudle,Consumer,East,Office Supplies,Binders,Avery Binder,11.55,-3.46,3
+CA-2016-118977,2016-10-13,Mike Caudle,Consumer,East,Office Supplies,Storage,Avery Color Coded Labels,4.29,0.73,3
+CA-2014-116296,2014-11-10,Lena Radford,Consumer,West,Technology,Copiers,Samsung CLP-510 Color Laser Printer,1199.97,347.99,3
+CA-2016-144174,2016-09-16,Eugene Moren,Home Office,West,Office Supplies,Labels,Avery 502,3.68,0.44,2
+CA-2016-144174,2016-09-16,Eugene Moren,Home Office,West,Office Supplies,Storage,Advantus Push Pins,9.26,2.78,4
+CA-2015-130813,2015-06-16,Brooke Foley,Consumer,Central,Technology,Phones,Samsung SCH-U340,9.99,3.5,2
+CA-2015-130813,2015-06-16,Brooke Foley,Consumer,Central,Technology,Accessories,Motorola Bluetooth Headset,38.88,5.83,3
